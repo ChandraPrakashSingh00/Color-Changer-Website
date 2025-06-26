@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Background Color Changer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">ColorChanger</div>
+    <button class="toggle-btn" id="toggleBtn">&#9776;</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#">Home</a>
+      <a href="#">Projects</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Change the Background Color</h1>
+    <div class="button-group">
+      <button onclick="changeColor('#ff6b6b')">Red</button>
+      <button onclick="changeColor('#6bcB77')">Green</button>
+      <button onclick="changeColor('#4d96ff')">Blue</button>
+      <button onclick="changeColor('#ffa502')">Orange</button>
+      <button onclick="changeColor('#f368e0')">Pink</button>
+      <button onclick="changeColor('#1e272e')">Dark</button>
+      <button onclick="changeColor('#ffffff')">White</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
